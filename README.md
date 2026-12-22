@@ -1,3 +1,5 @@
+🇧🇷 **Português** · 🇺🇸 [English](en/README.md)
+
 # NovaPay — Três Arquiteturas para Crescer 10× e Modelo de Custos na AWS conduzidos com Agentes de IA
 
 ![capa](capa.png)
